@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://www.cozywork.fr/</loc><priority>1.0</priority></url>
+<url><loc>https://www.cozywork.fr/catalogue.html</loc><priority>0.9</priority></url>
+<url><loc>https://www.cozywork.fr/personnaliser.html</loc><priority>0.9</priority></url>
+<url><loc>https://www.cozywork.fr/concept.html</loc><priority>0.7</priority></url>
+<url><loc>https://www.cozywork.fr/qui-sommes-nous.html</loc><priority>0.7</priority></url>
+<url><loc>https://www.cozywork.fr/engagements.html</loc><priority>0.7</priority></url>
+<url><loc>https://www.cozywork.fr/faq.html</loc><priority>0.6</priority></url>
+<url><loc>https://www.cozywork.fr/contact.html</loc><priority>0.8</priority></url>
+<url><loc>https://www.cozywork.fr/abonnement-essentiel.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/abonnement-essentiel-cozywork-box-mensuelle-friandises-biscuits-confiture.jpg</image:loc><image:title>Abonnement Essentiel COZYWORK</image:title></image:image></url>
+<url><loc>https://www.cozywork.fr/abonnement-confort.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/abonnement-confort-cozywork-box-mensuelle-gourde-bougie-biscuits-confiture.jpg</image:loc><image:title>Abonnement Confort COZYWORK</image:title></image:image></url>
+<url><loc>https://www.cozywork.fr/abonnement-premium.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/abonnement-premium-cozywork-box-mensuelle-mug-bougie-the-confiture-biscuits.jpg</image:loc><image:title>Abonnement Premium COZYWORK</image:title></image:image></url>
+<url><loc>https://www.cozywork.fr/box-welcome.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/box-bienvenue-cozywork-mug-carnet-betises-de-cambrai.jpg</image:loc><image:title>Box Bienvenue COZYWORK</image:title></image:image></url>
+<url><loc>https://www.cozywork.fr/box-christmas.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/box-fetes-fin-annee-cozywork-coffret-gourmand-nord.jpg</image:loc><image:title>Box Fêtes de fin d’année COZYWORK</image:title></image:image></url>
+<url><loc>https://www.cozywork.fr/box-team-building.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/box-cohesion-cozywork-jeu-de-plateau-quiz-jus-de-pomme.jpg</image:loc><image:title>Box Cohésion COZYWORK</image:title></image:image></url>
+<url><loc>https://www.cozywork.fr/box-relax.html</loc><priority>0.8</priority><image:image><image:loc>https://www.cozywork.fr/assets/images/box-pause-cosy-cozywork-the-gaufres-bougie-micro-pauses.jpg</image:loc><image:title>Box Pause Cosy COZYWORK</image:title></image:image></url>
+</urlset>

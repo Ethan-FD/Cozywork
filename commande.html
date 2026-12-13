@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vos coordonnées | COZYWORK</title>
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Renseignez vos coordonnées pour finaliser votre demande de commande COZYWORK.">
+<link rel="canonical" href="https://www.cozywork.fr/commande.html">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><meta name="theme-color" content="#456653">
+<style>
+.checkout-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:38px;align-items:start}
+.checkout-card,.checkout-summary{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px;box-shadow:0 12px 35px rgba(38,53,44,.06)}
+.checkout-card h2,.checkout-summary h2{font-size:25px;margin-bottom:8px}
+.checkout-card>p{color:var(--muted);font-size:13px;margin-bottom:25px}
+.checkout-form{display:grid;gap:18px}
+.checkout-form .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.checkout-form label{display:grid;gap:7px;font-size:12px;font-weight:700;color:var(--ink)}
+.checkout-form input,.checkout-form textarea{width:100%;border:1px solid #dfe4dc;border-radius:6px;padding:13px 14px;background:#fff;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.checkout-form select{width:100%;border:1px solid #dfe4dc;border-radius:6px;padding:13px 14px;background:#fff;color:var(--ink);font-weight:400;outline:none;transition:border-color .2s,box-shadow .2s}
+.checkout-form select:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(69,102,83,.12)}
+.checkout-form input:focus,.checkout-form textarea:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(69,102,83,.12)}
+.checkout-form .field-hint{font-weight:400;color:var(--muted)}
+.delivery-toggle{display:flex!important;grid-template-columns:auto 1fr;align-items:center;gap:10px!important;font-weight:600!important}
+.delivery-toggle input{width:17px;height:17px;accent-color:var(--forest)}
+#different-delivery-fields[hidden]{display:none}
+.checkout-summary{position:sticky;top:105px;background:var(--cream)}
+.checkout-summary .checkout-item{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid rgba(69,102,83,.16);font-size:13px}
+.checkout-summary .checkout-total{display:flex;justify-content:space-between;gap:15px;padding-top:18px;font-weight:800;font-size:17px}
+.checkout-summary p{font-size:11px;color:var(--muted);margin:14px 0 0}
+.checkout-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.checkout-actions .btn{min-width:220px}
+.checkout-error{color:#a43d32;font-size:13px}
+.checkout-success{background:#eef4ed;border:1px solid #cbd9c8;border-radius:9px;padding:22px}
+@media(max-width:800px){.checkout-layout{grid-template-columns:1fr}.checkout-summary{position:static;order:-1}}
+@media(max-width:560px){.checkout-card,.checkout-summary{padding:21px}.checkout-form .form-row{grid-template-columns:1fr}.checkout-actions .btn{width:100%}}
+.payment-logos{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+.payment-logos img{display:block;width:72px;height:45px;max-width:100%;object-fit:contain;object-position:center;border:1px solid #e8eae5;border-radius:7px;background:#fff;padding:4px;box-sizing:border-box;flex:0 1 72px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="COZYWORK, accueil"><span class="brand-mark">c.</span><span>cozywork<span class="brand-dot">.</span></span></a>
+<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="i i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="i i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+<nav class="main-nav" aria-label="Navigation principale"><a href="concept.html">Notre concept</a><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="index.html#abonnements">Abonnements</a><a href="catalogue.html">Box à la carte</a><a href="engagements.html">Nos engagements</a></nav>
+<div class="nav-actions"><a class="text-link" href="contact.html">Parlons de votre projet</a><a class="cart-link" href="panier.html">Panier <span id="cart-count" class="cart-count">0</span></a></div>
+</div></header>
+<main id="main">
+<section class="page-hero compact"><div class="container"><span class="eyebrow">ÉTAPE 2 SUR 2</span><h1>Vos coordonnées <em>professionnelles.</em></h1><p>Quelques informations pour préparer votre commande et organiser la livraison.</p></div></section>
+<section class="section"><div class="container checkout-layout">
+<div class="checkout-card">
+<h2>Informations de facturation</h2><p>Les champs marqués d'un astérisque sont obligatoires.</p>
+<form id="checkout-form" class="checkout-form">
+<div class="form-row">
+<label for="first-name">Prénom *<input id="first-name" name="firstName" autocomplete="given-name" required></label>
+<label for="last-name">Nom *<input id="last-name" name="lastName" autocomplete="family-name" required></label>
+</div>
+<div class="form-row">
+<label for="company">Raison sociale de l'entreprise *<input id="company" name="company" autocomplete="organization" required placeholder="Ex. Groupe Horizon SAS"></label>
+<label for="role">Votre fonction *<select id="role" name="role" required><option value="">Sélectionner…</option><option value="RH / Responsable QVCT">DRH / Responsable QVCT</option><option value="Office Manager">Office Manager / Happiness Officer</option><option value="Direction / Gérant">Dirigeant(e) / Fondateur(trice)</option><option value="CSE">Élu(e) CSE</option><option value="Achats">Service Achats</option></select></label>
+</div>
+<label for="company-address">Adresse de l'entreprise *<textarea id="company-address" name="companyAddress" rows="2" autocomplete="street-address" required placeholder="Rue, code postal, ville, pays"></textarea></label>
+<div class="form-row">
+<label for="siret">Numéro SIRET (14 chiffres) *<input id="siret" name="siret" inputmode="numeric" pattern="[0-9\s]{14,17}" autocomplete="off" required placeholder="802 954 785 00028"></label>
+<label for="vat"><span>N° de TVA intracommunautaire <span class="field-hint">(facultatif)</span></span><input id="vat" name="vat" autocomplete="off" placeholder="FR 42 802954785"></label>
+</div>
+<div class="form-row">
+<label for="po-number"><span>N° de bon de commande interne (PO) <span class="field-hint">(facultatif)</span></span><input id="po-number" name="poNumber" autocomplete="off" placeholder="Ex. PO-2026-084"></label>
+<label for="delivery-date">Date de livraison souhaitée *<input id="delivery-date" name="deliveryDate" type="date" required></label>
+</div>
+<h2>Livraison</h2>
+<label class="delivery-toggle"><input type="checkbox" id="different-delivery" name="differentDelivery"> L'adresse de livraison est différente</label>
+<div id="different-delivery-fields" hidden>
+<label for="delivery-address">Adresse de livraison *<textarea id="delivery-address" name="deliveryAddress" rows="3" placeholder="Nom du destinataire, rue, code postal, ville, pays"></textarea></label>
+</div>
+<h2>Mode de règlement</h2>
+<div class="payment-options">
+<label class="delivery-toggle"><input type="radio" name="paymentMethod" value="Virement bancaire sur facture (30 jours)" checked> Virement sur facture (30 jours)</label>
+<label class="delivery-toggle"><input type="radio" name="paymentMethod" value="Carte bancaire professionnelle"> Carte bancaire professionnelle</label>
+<label class="delivery-toggle"><input type="radio" name="paymentMethod" value="Prélèvement SEPA B2B (abonnements)"> Prélèvement SEPA B2B (abonnements)</label>
+<label class="delivery-toggle"><input type="radio" name="paymentMethod" value="Devis officiel à valider (sans paiement immédiat)"> Devis officiel, sans paiement immédiat</label>
+</div>
+<h2>Coordonnées de contact</h2>
+<div class="form-row">
+<label for="email">Adresse e-mail *<input id="email" name="email" type="email" autocomplete="email" required></label>
+<label for="phone">Numéro de téléphone *<input id="phone" name="phone" type="tel" autocomplete="tel" required></label>
+</div>
+<label for="notes"><span>Informations complémentaires <span class="field-hint">(facultatif)</span></span><textarea id="notes" name="notes" rows="3" placeholder="Instructions de livraison, personnalisation du logo, remarques..."></textarea></label>
+<p class="form-note">En validant, vous enregistrez votre commande auprès de COZYWORK. Vous obtenez aussitôt une référence et un bon de commande à imprimer.</p>
+<div class="checkout-actions"><a class="under-link" href="panier.html">← Retour au panier</a><button class="btn btn-primary" type="submit">Valider ma commande <span class="ico">↗</span></button></div>
+<p id="checkout-status" class="checkout-error" role="status" aria-live="polite"></p>
+</form>
+</div>
+<aside class="checkout-summary"><h2>Votre sélection</h2><div id="checkout-items"><p>Chargement du panier…</p></div><div class="checkout-total"><span>Total indicatif HT</span><b id="checkout-total">—</b></div><p>Montants hors taxes et hors livraison. La TVA est ajoutée au récapitulatif de commande.</p>
+<div class="payment-methods"><span class="payment-methods-title">Règlement 100 % professionnel</span><ul class="payment-b2b"><li>Virement sur facture à 30 jours</li><li>Carte bancaire professionnelle</li><li>Prélèvement SEPA B2B pour les abonnements</li><li>Devis officiel, sans paiement immédiat</li></ul></div><div class="container footer-bottom"><span>© 2026 COZYWORK</span><span>Imaginé avec attention</span></div></footer>
+<script src="assets/app.js" defer></script><script src="assets/checkout.js" defer></script>
+</body></html>

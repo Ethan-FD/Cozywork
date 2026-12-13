@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.cozywork.fr/#organization",
+      "name": "COZYWORK",
+      "url": "https://www.cozywork.fr/",
+      "logo": "https://www.cozywork.fr/assets/logo.svg",
+      "description": "Plateforme B2B spécialisée dans la qualité de vie et des conditions de travail (QVCT) : box mensuelles personnalisables de produits locaux éco-conçus et activités de cohésion d’équipe, pour les entreprises sur site comme en télétravail.",
+      "areaServed": "FR",
+      "knowsAbout": [
+        "Qualité de vie et des conditions de travail (QVCT)",
+        "Cohésion d’équipe et team building en entreprise",
+        "Onboarding et welcome pack salarié",
+        "Cadeaux d’affaires responsables et plafonds URSSAF",
+        "Bien-être au travail et télétravail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "bonjour@cozywork.fr",
+        "contactType": "sales",
+        "areaServed": "FR",
+        "availableLanguage": "French"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "name": "Catalogue B2B COZYWORK : abonnements et box à la carte",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Abonnement Essentiel",
+          "description": "Le moment d’équipe mensuel : 3 produits (gourmand, bien-être, objet durable) et une activité de cohésion de 10 à 20 minutes.",
+          "price": "19.90",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/abonnement-essentiel.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Abonnement Confort",
+          "description": "L’expérience sur-mesure : sélection étendue d’artisans locaux, atelier guidé ou activité partenaire et mini-bilan RH.",
+          "price": "40.00",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/abonnement-confort.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Abonnement Premium",
+          "description": "Box mensuelle à thème : 8 à 10 produits locaux responsables, une activité de 10 à 30 minutes, une carte producteur, un atelier guidé et un mini-bilan RH.",
+          "price": "60.00",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/abonnement-premium.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Box Bienvenue (onboarding)",
+          "description": "Coffret d’intégration : Bêtises de Cambrai Maison Afchain, gourde ou mug éco-conçu personnalisable, carnet recyclé et jeu brise-glace.",
+          "price": "39.90",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/box-welcome.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Box Pause Cosy (QVCT)",
+          "description": "Coffret bien-être du quotidien : infusion bio, biscuits artisanaux, bougie végétale et cartes de micro-pauses.",
+          "price": "29.90",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/box-relax.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Box Cohésion (séminaire)",
+          "description": "Coffret team building : défi collectif clé en main (quiz ou chasse au trésor) et goûter artisanal partagé.",
+          "price": "34.90",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/box-team-building.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "Box Fêtes de fin d’année",
+          "description": "Coffret cadeau d’entreprise de fin d’année : épicerie fine du Nord, boisson artisanale, décoration réutilisable et jeu collectif.",
+          "price": "44.90",
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": "https://www.cozywork.fr/box-christmas.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelle box COZYWORK choisir pour l’onboarding d’un nouveau salarié ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La Box Bienvenue (39,90 € HT par personne) est conçue pour l’intégration : un mug ou une gourde personnalisable, des Bêtises de Cambrai, un carnet recyclé et un jeu de cartes pour faciliter les échanges dès le premier jour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la différence entre les abonnements Essentiel, Confort et Premium ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Essentiel (19,90 € HT par collaborateur et par mois), « Le moment d’équipe », comprend 3 produits et une activité de 10 à 20 minutes. Confort (40,00 € HT), « L’expérience sur-mesure », propose une sélection étendue d’artisans locaux et une activité partenaire. Premium (60,00 € HT) offre un thème différent chaque mois avec 8 à 10 produits locaux. Confort et Premium incluent l’atelier guidé et le mini-bilan pour le RH."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les box COZYWORK entrent-elles dans le plafond URSSAF des cadeaux ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En 2026, le plafond URSSAF est de 200 € par salarié et par événement reconnu (Noël, rentrée, naissance, mariage…). Le prix de chaque box COZYWORK, de 19,90 € à 60,00 € HT par collaborateur, se situe sous ce plafond. L’exonération dépend aussi des autres conditions : à valider avec votre expert-comptable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment animer un séminaire ou un team building avec la Box Cohésion ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La Box Cohésion (34,90 € HT par personne) contient un défi d’équipe prêt à jouer (quiz sur Cambrai et le Cambrésis, chasse au trésor ou atelier créatif) et de quoi faire un goûter partagé, pour un séminaire ou une demi-journée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on commander sur facture ou obtenir un devis B2B en ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, COZYWORK s’adresse aux professionnels : à la commande, vous renseignez votre SIRET, votre numéro de bon de commande (PO) et choisissez le règlement par virement sur facture à 30 jours, carte professionnelle ou prélèvement SEPA B2B, ou un devis officiel sans paiement immédiat."
+          }
+        }
+      ]
+    }
+  ]
+}
