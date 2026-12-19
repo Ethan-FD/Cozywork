@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /panier.html
+Disallow: /commande.html
+Disallow: /estimation.html
+Disallow: /*?*
+
 Sitemap: https://www.cozywork.fr/sitemap.xml

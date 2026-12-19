@@ -120,7 +120,7 @@ La page `commande.html` collecte les coordonnées de facturation et de livraison
 - **Visuels des 3 abonnements** (`assets/images/abonnement-*-cozywork-*.jpg`, 1000 × 900, fond prolongé pour les cadres portrait) intégrés aux fiches d'abonnement, aux cartes de l'accueil, aux vignettes du panier et du pop-up, aux balises `og:image`, au JSON-LD et au sitemap. Les images d'origine font environ 500 px de large : fournir des fichiers plus grands donnerait un rendu plus net.
 
 ## Mise à jour (v3.13, suite)
-- **Nombre de produits par formule** : Essentiel 3, Confort 5, Premium 8 à 10 (les « 3 à 5 » d'avant, plus 5).
+- **Nombre de produits par formule** : Essentiel 3, Confort 5, Premium 6.
 
 ## Mise à jour (v3.14)
 - **CGV retirées** : page `cgv.html`, lien de pied de page et entrée du sitemap supprimés.
@@ -129,3 +129,13 @@ La page `commande.html` collecte les coordonnées de facturation et de livraison
 
 ## Mise à jour (v3.15)
 - **Catalogue** : espace réduit entre les box événementielles et les box bien-être & cohésion (classes `catalogue-first` et `catalogue-alt`).
+
+## Mise à jour (v3.16) : fiches produit conformes au cours
+- **Titres et méta** : H1 avec mots-clés (sous-titre de H1), balises `<title>`, meta descriptions et accroches orientées bénéfices.
+- **Description** : courte (2-3 phrases) sous l'accroche, longue (section « storytelling » avec bénéfices) et inclusions reformulées en avantages. Pas de sélecteur de variante, de fiche technique ni de guide d'utilisation (produits sans variantes, box).
+- **Prix et disponibilité** : mention « Disponible sur commande / à la souscription », délai de livraison (5 à 7 jours ouvrés), modes de règlement B2B ; `availability` et `shippingDetails` dans le JSON-LD.
+- **Favoris** (mémorisés dans le navigateur, cœur visible sur les cartes du catalogue) et **partage** (LinkedIn, e-mail, copie du lien).
+
+## Mise à jour (v3.17)
+- **Premium** : 6 produits locaux par box (au lieu de « 8 à 10 »), partout : fiche, accueil, FAQ, estimation, données structurées.
+- **Calendrier des box à thème** : lien présent uniquement sur la fiche Premium (retiré des fiches Essentiel et Confort). Confort a son propre texte « Pour quelles équipes ? ».

@@ -1,0 +1,32 @@
+# COZYWORK
+
+> Plateforme B2B spécialisée dans la qualité de vie et des conditions de travail (QVCT) : box mensuelles personnalisables de produits locaux des Hauts-de-France et activités de cohésion d'équipe, pour les entreprises sur site comme en télétravail.
+
+## Informations clés
+- **Cible** : Entreprises, associations, TPE/PME, responsables RH, office managers, dirigeants et membres de CSE.
+- **Ancrage local** : Cambrai (Hauts-de-France).
+- **Zone de livraison** : France entière (livraison groupée au bureau ou expédition individuelle pour le télétravail).
+- **Délais de livraison** : 5 à 7 jours ouvrés après validation de la commande.
+- **Minimum de commande** : Aucun minimum de commande.
+- **Paiement B2B** : Virement sur facture à 30 jours, carte professionnelle, prélèvement SEPA B2B ou devis officiel sans paiement immédiat (SIRET et PO acceptés).
+- **Contact** : bonjour@cozywork.fr
+
+## Abonnements QVCT mensuels
+- [Abonnement Essentiel](https://www.cozywork.fr/abonnement-essentiel.html) : 19,90 € HT / collaborateur / mois. « Le moment d'équipe » — 3 produits locaux et 1 activité de cohésion (10 à 20 min).
+- [Abonnement Confort](https://www.cozywork.fr/abonnement-confort.html) : 40,00 € HT / collaborateur / mois. « L'expérience sur-mesure » — 5 produits locaux d'artisans, activité partenaire, atelier guidé et mini-bilan RH.
+- [Abonnement Premium](https://www.cozywork.fr/abonnement-premium.html) : 60,00 € HT / collaborateur / mois. Thème différent chaque mois — 6 produits locaux, activité de 10 à 30 min, atelier guidé et mini-bilan RH.
+
+## Box à la carte (paiement unique, sans engagement)
+- [Box Bienvenue (Onboarding)](https://www.cozywork.fr/box-welcome.html) : 39,90 € HT / personne. Mug ou gourde personnalisable, Bêtises de Cambrai, carnet recyclé et jeu de cartes d'intégration.
+- [Box Cohésion (Team Building)](https://www.cozywork.fr/box-team-building.html) : 34,90 € HT / personne. Défi d'équipe prêt à jouer (quiz Cambrai et Cambrésis, chasse au trésor ou atelier créatif) et goûter partagé.
+- [Box Pause Cosy](https://www.cozywork.fr/box-relax.html) : Thés, gaufres et bougie pour les micro-pauses bien-être.
+- [Box Fêtes de fin d'année](https://www.cozywork.fr/box-christmas.html) : Coffret gourmand du Nord pour Noël et les événements de fin d'année (compatible avec le plafond URSSAF 2026 de 200 € par salarié et par événement reconnu).
+
+## Outils et pages utiles
+- [Accueil et simulateur de budget](https://www.cozywork.fr/#simulateur) : Estimation instantanée (en PDF) selon l'effectif et la durée (1 à 12 mois).
+- [Catalogue des box à la carte](https://www.cozywork.fr/catalogue.html) : Vue d'ensemble des coffrets ponctuels.
+- [Personnaliser ma box](https://www.cozywork.fr/personnaliser.html) : Demande de devis sur-mesure (effectif, budget, occasion, options sans alcool et végétariennes).
+- [Questions fréquentes (FAQ)](https://www.cozywork.fr/faq.html) : Détails sur les tarifs HT/TTC, l'engagement, la livraison et le plafond URSSAF 2026.
+- [Notre concept](https://www.cozywork.fr/concept.html) et [Nos engagements](https://www.cozywork.fr/engagements.html) : Démarche RSE et producteurs partenaires du Nord et des Hauts-de-France.
+- [Qui sommes-nous ?](https://www.cozywork.fr/qui-sommes-nous.html) : Histoire et mission de COZYWORK.
+- [Contact & devis](https://www.cozywork.fr/contact.html) : Formulaire de contact et demande de rappel.
